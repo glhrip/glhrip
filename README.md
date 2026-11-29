@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./atelier/stats.93a5ca7d.svg" width="49%" alt="GitHub stats"/>
+  <img src="./atelier/stats.0b0262ec.svg" width="49%" alt="GitHub stats"/>
   <img src="./atelier/languages.7b1e9644.svg" width="49%" alt="Top languages"/>
 </p>
 
