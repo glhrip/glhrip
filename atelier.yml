@@ -1,0 +1,31 @@
+# Readme Atelier: edit this file, commit, and your profile rebuilds itself.
+# Themes: minimal · y2k · minecraft · terminal · pixel · garden
+# Docs: https://github.com/monokernn/readme-atelier#config
+
+username: glhrip
+theme: pixel
+name: Galih Rizky Pradana
+tagline: Full stack developer, powered by AI
+about:
+  - Building web & mobile apps end-to-end
+  - Laravel · Flutter · JavaScript
+  - Code first, ship fast
+stack:
+  - javascript
+  - php
+  - laravel
+  - dart
+  - flutter
+  - python
+  - mysql
+  - git
+socials:
+  github: glhrip
+  linkedin: galihrizkyp
+sections:
+  - header
+  - socials
+  - stats
+  - activity
+  - stack
+  - footer
