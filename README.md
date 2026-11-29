@@ -41,23 +41,31 @@ and build better. Not replacing the craft — accelerating it.
 
 ---
 
-### GitHub Stats
+### GitHub Activity
 
 <div align="center">
-<table border="0" cellspacing="0" cellpadding="8">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=glhrip&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" height="165"/>
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=glhrip&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=jupyter%20notebook" height="165"/>
-    </td>
-  </tr>
-</table>
 
-<img src="https://streak-stats.demolab.com?user=glhrip&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" width="70%"/>
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=glhrip&theme=tokyo-night&hide_border=true&area=true&hide_title=true)](https://github.com/glhrip)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=glhrip&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+</div>
+
+---
+
+### GitHub Trophies
+
+<div align="center">
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=glhrip&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/glhrip)
+
+</div>
+
+---
+
+### Snake
+
+<div align="center">
+
+![snake gif](https://raw.githubusercontent.com/glhrip/glhrip/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
