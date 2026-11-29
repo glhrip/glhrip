@@ -15,7 +15,7 @@
 
 <p align="center"><img src="./atelier/activity.59563c7b.svg" width="100%" alt="Contribution activity"/></p>
 
-<p align="center"><img src="./atelier/stack.a068d821.svg" width="100%" alt="Tech stack"/></p>
+<p align="center"><img src="./atelier/stack.2edd7311.svg" width="100%" alt="Tech stack"/></p>
 
 <p align="center"><img src="./atelier/footer.e8c85e7c.svg" width="100%" alt="Footer"/></p>
 

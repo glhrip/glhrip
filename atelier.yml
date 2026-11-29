@@ -12,6 +12,7 @@ about:
   - Code first, ship fast
 stack:
   - javascript
+  - react
   - php
   - laravel
   - dart
