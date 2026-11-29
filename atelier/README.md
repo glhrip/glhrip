@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="./atelier/stats.93a5ca7d.svg" width="49%" alt="GitHub stats"/>
-  <img src="./atelier/languages.7b1e9644.svg" width="49%" alt="Top languages"/>
+  <img src="./atelier/languages.c8630c60.svg" width="49%" alt="Top languages"/>
 </p>
 
 <p align="center"><img src="./atelier/activity.59563c7b.svg" width="100%" alt="Contribution activity"/></p>
